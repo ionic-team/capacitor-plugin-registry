@@ -145,6 +145,8 @@
 @diningcity/capacitor-qr-scanner
 @dolosplus/zebra-capacitor
 @dutchconcepts/capacitor-barcode-scanner
+@dwbn/capacitor-plugin-playlist
+@dwbn/capacitor-video-player
 @dynatrace/cordova-plugin
 @enertrag/p2pconnect
 @falconeta/capacitor-wifi-connect
